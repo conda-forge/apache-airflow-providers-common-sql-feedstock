@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-common-sql
-  version: "3.2.0"
+  version: "3.2.1"
   latest_airflow: 3.3.0
 
 recipe:
@@ -9,7 +9,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_common_sql-${{ version }}.tar.gz
-  sha256: 97470aa0c54efa8c97af5a7bb81c0290b65c7782e8a2aad96c3c95028291a9d6
+  sha256: aa41765d6c9570588bae7acd3a16896609ae35fe81803615d037da8f06337f91
 
 build:
   noarch: python
